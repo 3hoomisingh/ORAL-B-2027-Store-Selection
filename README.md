@@ -23,7 +23,7 @@ A campaign costs €1.5k, and a success brings €2.5k in sales. A store is wort
 - ORAL B KNIME WORKFLOW.knwf
 -  ORAL B Presentation PDF
 
-Input data is no included due to company data
+Input data is no included due to it being confidential company data
 
 ## Tools
 
